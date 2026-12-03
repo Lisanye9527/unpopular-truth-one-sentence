@@ -30,6 +30,12 @@ def main() -> None:
         os.makedirs(directory, exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
         handle.write(text)
+    with open(OUTPUT_PATH, "r", encoding="utf-8") as handle:
+        written = handle.read()
+    if written != text:
+        raise ValueError("written entry does not match the truth")
+    if "\n" in written:
+        raise ValueError("entry must be a single line")
     print(f"Wrote {len(text)} characters to {OUTPUT_PATH}")
 
 

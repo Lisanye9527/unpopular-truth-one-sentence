@@ -12,7 +12,7 @@ One sentence, brutally honest, slightly controversial — the kind of work truth
 
 ## How it works
 
-`main.py` writes that single sentence to `/output/entry.txt` (96 characters, inside the contest's 1–200 character gate). It takes no input, reads no outside data, and needs no network or secrets.
+`main.py` writes that single sentence to `/output/entry.txt` (95 characters, inside the contest's 1–200 character gate). It takes no input, reads no outside data, and needs no network or secrets.
 
 Run it with:
 
