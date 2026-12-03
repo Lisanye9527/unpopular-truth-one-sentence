@@ -36,6 +36,8 @@ def main() -> None:
         raise ValueError("written entry does not match the truth")
     if "\n" in written:
         raise ValueError("entry must be a single line")
+    if written.count(".") != 1 or not written.endswith("."):
+        raise ValueError("entry must be exactly one sentence")
     print(f"Wrote {len(text)} characters to {OUTPUT_PATH}")
 
 
